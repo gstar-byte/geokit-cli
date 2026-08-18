@@ -1,0 +1,27 @@
+{
+  "name": "@gstar-byte/geokit-cli",
+  "version": "0.1.0",
+  "description": "Official CLI for Generative Engine Optimization (GEO), llms.txt validation, and AI readiness audits.",
+  "main": "bin/geokit.mjs",
+  "bin": {
+    "geokit": "bin/geokit.mjs",
+    "geokit-audit": "bin/geokit.mjs"
+  },
+  "homepage": "https://geokit.site",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gstar-byte/geokit-cli"
+  },
+  "keywords": [
+    "geo",
+    "ai-seo",
+    "llms-txt",
+    "generative-engine-optimization",
+    "chatgpt",
+    "perplexity",
+    "webmaster-tools"
+  ],
+  "author": "Will Sun <contact@geokit.site> (https://geokit.site)",
+  "license": "MIT",
+  "type": "module"
+}
