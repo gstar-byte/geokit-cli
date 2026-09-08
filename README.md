@@ -6,10 +6,26 @@
 
 ## ⚡ Quick Start
 
-Run an instant AI search readiness audit on any website without installing anything:
-
+### 1. NPX (Node.js)
 ```bash
 npx @gstar-byte/geokit-cli audit https://yoursite.com
+```
+
+### 2. Docker (Zero Node.js dependency)
+```bash
+docker run --rm ghcr.io/gstar-byte/geokit-cli audit https://yoursite.com
+```
+
+### 3. Homebrew (macOS / Linux)
+```bash
+brew install gstar-byte/tap/geokit
+geokit audit https://yoursite.com
+```
+
+### 4. Python (PyPI)
+```bash
+pip install geokit-cli
+geokit audit https://yoursite.com
 ```
 
 ---
